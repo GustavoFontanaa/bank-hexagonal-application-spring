@@ -34,10 +34,14 @@ public class AccountMapper {
     private Limit toLimit(String limit) {
         String[] splitLimit = limit.split(",");
 
+        if (splitLimit.length != 3) {
+            throw new IllegalArgumentException("Invalid limit format");
+        }
+
         return new Limit(
                 Double.parseDouble(splitLimit[0]),
                 Double.parseDouble(splitLimit[1]),
-                Double.parseDouble(splitLimit[0])
+                Double.parseDouble(splitLimit[2])
         );
     }
 }
