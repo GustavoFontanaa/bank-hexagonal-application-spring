@@ -12,12 +12,15 @@
         <module name="bank-api" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="bank-hexagonal-application-spring" target="1.5" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="bank-api" options="" />
       <module name="bank-h2-adapter" options="" />
-      <module name="bank-hexagon" options="-parameters" />
+      <module name="bank-hexagon" options="" />
       <module name="bank-mysql-adapter" options="" />
     </option>
   </component>
