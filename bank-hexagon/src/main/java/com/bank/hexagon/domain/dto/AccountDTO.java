@@ -9,7 +9,7 @@ public record AccountDTO(
         String accountNumber,
         Double balance,
         UUID accountHolderId,
-        String limit,
+        String accountLimit,
         boolean active
 ) {
 }

@@ -21,7 +21,7 @@ public class AccountMapper {
                 entity.getAccountNumber(),
                 entity.getBalance(),
                 entity.getAccountHolderId(),
-                entity.getLimit(),
+                entity.getAccountLimit(),
                 entity.isActive()
         );
     }

@@ -26,7 +26,7 @@ public class AccountMapper {
                 accountDTO.accountNumber(),
                 accountDTO.balance(),
                 new AccountHolderId(accountDTO.accountHolderId()),
-                toLimit(accountDTO.limit()),
+                toLimit(accountDTO.accountLimit()),
                 accountDTO.active()
         );
     }

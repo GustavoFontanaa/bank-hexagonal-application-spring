@@ -3,10 +3,12 @@ package com.bank.hexagon.infrastructure.repository;
 import com.bank.hexagon.domain.dto.AccountDTO;
 import com.bank.hexagon.infrastructure.AccountRepository;
 import com.bank.hexagon.port.driven.AccountDrivenPort;
+import org.springframework.stereotype.Repository;
 
 import java.util.List;
 import java.util.UUID;
 
+@Repository
 public class AccountRepositoryImpl implements AccountRepository {
     private final AccountDrivenPort accountDrivenPort;
 
